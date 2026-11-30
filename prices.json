@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T09:05:08Z",
+  "updatedAt": "2026-11-30T22:21:06Z",
   "symbols": {
     "AAPL": {
-      "priceCents": 35854,
+      "priceCents": 35400,
       "currency": "USD"
     },
     "AFRM": {
-      "priceCents": 6188,
+      "priceCents": 6302,
       "currency": "USD"
     },
     "AMH": {
-      "priceCents": 3330,
+      "priceCents": 3274,
       "currency": "USD"
     },
     "AMZN": {
-      "priceCents": 25412,
+      "priceCents": 25874,
       "currency": "USD"
     },
     "AVB": {
@@ -22,19 +22,19 @@
       "currency": "USD"
     },
     "BB": {
-      "priceCents": 905,
+      "priceCents": 955,
       "currency": "USD"
     },
     "BBW": {
-      "priceCents": 2844,
+      "priceCents": 2788,
       "currency": "USD"
     },
     "BBWI": {
-      "priceCents": 2047,
+      "priceCents": 1870,
       "currency": "USD"
     },
     "BBY": {
-      "priceCents": 10418,
+      "priceCents": 10279,
       "currency": "USD"
     },
     "BITF": {
@@ -42,7 +42,7 @@
       "currency": "USD"
     },
     "CIFR": {
-      "priceCents": 568,
+      "priceCents": 632,
       "currency": "USD"
     },
     "CLSK": {
@@ -50,7 +50,7 @@
       "currency": "USD"
     },
     "CMCSA": {
-      "priceCents": 2608,
+      "priceCents": 2560,
       "currency": "USD"
     },
     "CNXN": {
@@ -58,11 +58,11 @@
       "currency": "USD"
     },
     "CRCT": {
-      "priceCents": 898,
+      "priceCents": 890,
       "currency": "USD"
     },
     "CRWD": {
-      "priceCents": 21720,
+      "priceCents": 23524,
       "currency": "USD"
     },
     "CTRA": {
@@ -70,31 +70,31 @@
       "currency": "USD"
     },
     "DIS": {
-      "priceCents": 12724,
+      "priceCents": 12857,
       "currency": "USD"
     },
     "DKS": {
-      "priceCents": 16441,
+      "priceCents": 15028,
       "currency": "USD"
     },
-    "LNG": {
-      "priceCents": 30504,
+    "SOFI": {
+      "priceCents": 1348,
       "currency": "USD"
     },
-    "MAA": {
-      "priceCents": 11749,
+    "SPY": {
+      "priceCents": 73166,
       "currency": "USD"
     },
-    "MARA": {
-      "priceCents": 559,
+    "TRGP": {
+      "priceCents": 28977,
       "currency": "USD"
     },
-    "NEGG": {
-      "priceCents": 911,
+    "UPST": {
+      "priceCents": 1744,
       "currency": "USD"
     },
-    "NFLX": {
-      "priceCents": 6093,
+    "WBD": {
+      "priceCents": 3095,
       "currency": "USD"
     }
   }
