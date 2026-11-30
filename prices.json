@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:49:48Z",
+  "updatedAt": "2026-11-30T09:05:08Z",
   "symbols": {
     "AAPL": {
       "priceCents": 35854,
@@ -77,14 +77,6 @@
       "priceCents": 16441,
       "currency": "USD"
     },
-    "KMI": {
-      "priceCents": 3207,
-      "currency": "USD"
-    },
-    "LC": {
-      "priceCents": 1921,
-      "currency": "USD"
-    },
     "LNG": {
       "priceCents": 30504,
       "currency": "USD"
@@ -95,6 +87,14 @@
     },
     "MARA": {
       "priceCents": 559,
+      "currency": "USD"
+    },
+    "NEGG": {
+      "priceCents": 911,
+      "currency": "USD"
+    },
+    "NFLX": {
+      "priceCents": 6093,
       "currency": "USD"
     }
   }
