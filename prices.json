@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:21:06Z",
+  "updatedAt": "2026-12-01T10:58:09Z",
   "symbols": {
     "AAPL": {
       "priceCents": 35400,
@@ -26,7 +26,7 @@
       "currency": "USD"
     },
     "BBW": {
-      "priceCents": 2788,
+      "priceCents": 2790,
       "currency": "USD"
     },
     "BBWI": {
@@ -34,11 +34,11 @@
       "currency": "USD"
     },
     "BBY": {
-      "priceCents": 10279,
+      "priceCents": 10275,
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 141,
+      "priceCents": 152,
       "currency": "USD"
     },
     "CIFR": {
@@ -46,7 +46,7 @@
       "currency": "USD"
     },
     "CLSK": {
-      "priceCents": 515,
+      "priceCents": 510,
       "currency": "USD"
     },
     "CMCSA": {
@@ -54,7 +54,7 @@
       "currency": "USD"
     },
     "CNXN": {
-      "priceCents": 8312,
+      "priceCents": 8075,
       "currency": "USD"
     },
     "CRCT": {
@@ -70,31 +70,11 @@
       "currency": "USD"
     },
     "DIS": {
-      "priceCents": 12857,
+      "priceCents": 12859,
       "currency": "USD"
     },
     "DKS": {
-      "priceCents": 15028,
-      "currency": "USD"
-    },
-    "SOFI": {
-      "priceCents": 1348,
-      "currency": "USD"
-    },
-    "SPY": {
-      "priceCents": 73166,
-      "currency": "USD"
-    },
-    "TRGP": {
-      "priceCents": 28977,
-      "currency": "USD"
-    },
-    "UPST": {
-      "priceCents": 1744,
-      "currency": "USD"
-    },
-    "WBD": {
-      "priceCents": 3095,
+      "priceCents": 15055,
       "currency": "USD"
     }
   }
