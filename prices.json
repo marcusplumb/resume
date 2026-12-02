@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-01T10:58:09Z",
+  "updatedAt": "2026-12-02T08:26:14Z",
   "symbols": {
     "AAPL": {
-      "priceCents": 35400,
+      "priceCents": 35119,
       "currency": "USD"
     },
     "AFRM": {
-      "priceCents": 6302,
+      "priceCents": 6553,
       "currency": "USD"
     },
     "AMH": {
-      "priceCents": 3274,
+      "priceCents": 3252,
       "currency": "USD"
     },
     "AMZN": {
-      "priceCents": 25874,
+      "priceCents": 26248,
       "currency": "USD"
     },
     "AVB": {
@@ -22,47 +22,47 @@
       "currency": "USD"
     },
     "BB": {
-      "priceCents": 955,
+      "priceCents": 1004,
       "currency": "USD"
     },
     "BBW": {
-      "priceCents": 2790,
+      "priceCents": 2682,
       "currency": "USD"
     },
     "BBWI": {
-      "priceCents": 1870,
+      "priceCents": 1819,
       "currency": "USD"
     },
     "BBY": {
-      "priceCents": 10275,
+      "priceCents": 10359,
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 152,
+      "priceCents": 169,
       "currency": "USD"
     },
     "CIFR": {
-      "priceCents": 632,
+      "priceCents": 687,
       "currency": "USD"
     },
     "CLSK": {
-      "priceCents": 510,
+      "priceCents": 539,
       "currency": "USD"
     },
     "CMCSA": {
-      "priceCents": 2560,
+      "priceCents": 2535,
       "currency": "USD"
     },
     "CNXN": {
-      "priceCents": 8075,
+      "priceCents": 7954,
       "currency": "USD"
     },
     "CRCT": {
-      "priceCents": 890,
+      "priceCents": 930,
       "currency": "USD"
     },
     "CRWD": {
-      "priceCents": 23524,
+      "priceCents": 23297,
       "currency": "USD"
     },
     "CTRA": {
@@ -70,11 +70,31 @@
       "currency": "USD"
     },
     "DIS": {
-      "priceCents": 12859,
+      "priceCents": 13098,
       "currency": "USD"
     },
     "DKS": {
-      "priceCents": 15055,
+      "priceCents": 15004,
+      "currency": "USD"
+    },
+    "TRGP": {
+      "priceCents": 30056,
+      "currency": "USD"
+    },
+    "UPST": {
+      "priceCents": 1757,
+      "currency": "USD"
+    },
+    "WBD": {
+      "priceCents": 3095,
+      "currency": "USD"
+    },
+    "WMB": {
+      "priceCents": 7044,
+      "currency": "USD"
+    },
+    "ZS": {
+      "priceCents": 25789,
       "currency": "USD"
     }
   }
