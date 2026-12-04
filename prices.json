@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:10:59Z",
+  "updatedAt": "2026-12-04T15:53:10Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34685,
@@ -77,24 +77,24 @@
       "priceCents": 14778,
       "currency": "USD"
     },
-    "KMI": {
-      "priceCents": 3311,
+    "SPY": {
+      "priceCents": 73918,
       "currency": "USD"
     },
-    "LC": {
-      "priceCents": 1921,
+    "TRGP": {
+      "priceCents": 30310,
       "currency": "USD"
     },
-    "LNG": {
-      "priceCents": 32351,
+    "UPST": {
+      "priceCents": 1686,
       "currency": "USD"
     },
-    "MAA": {
-      "priceCents": 11740,
+    "WBD": {
+      "priceCents": 3095,
       "currency": "USD"
     },
-    "MARA": {
-      "priceCents": 582,
+    "WMB": {
+      "priceCents": 7383,
       "currency": "USD"
     }
   }
