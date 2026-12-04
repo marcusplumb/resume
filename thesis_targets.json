@@ -1,52 +1,52 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 36.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
-    "spot": 33.07,
+    "spot": 33.52,
     "dcfModel": "FCFE",
-    "compsLow": 31.03,
-    "compsHigh": 37.8,
-    "netCashPerShare": -12.11,
+    "compsLow": 31.45,
+    "compsHigh": 38.31,
+    "netCashPerShare": -12.27,
     "cashPerShare": 0.15,
-    "dcfBase": 32.49,
-    "dcfBull": 37.25,
-    "dcfBear": 24.44
+    "dcfBase": 32.43,
+    "dcfBull": 37.17,
+    "dcfBear": 24.39
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 13.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
-    "spot": 10.83,
+    "spot": 10.72,
     "dcfModel": "FCFE",
-    "compsLow": 17.16,
-    "compsHigh": 31.35,
+    "compsLow": 16.98,
+    "compsHigh": 31.03,
     "netCashPerShare": 0.09,
     "cashPerShare": 0.47,
     "dcfBase": 1.2,
-    "dcfBull": 1.68,
+    "dcfBull": 1.67,
     "dcfBear": 0.61
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2026-12-04T16:54:53Z",
-    "centralEstimate": 37.0,
+    "updatedAt": "2026-12-04T23:50:41Z",
+    "centralEstimate": 38.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
-    "spot": 17.81,
+    "spot": 19.13,
     "dcfModel": "FCFE",
-    "compsLow": 17.02,
-    "compsHigh": 36.75,
-    "netCashPerShare": -6.2,
-    "cashPerShare": 0.78,
-    "dcfBase": 42.22,
-    "dcfBull": 47.43,
-    "dcfBear": 32.14
+    "compsLow": 18.28,
+    "compsHigh": 39.48,
+    "netCashPerShare": -6.66,
+    "cashPerShare": 0.84,
+    "dcfBase": 42.16,
+    "dcfBull": 47.36,
+    "dcfBear": 32.1
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 12.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 26.96,
@@ -56,12 +56,12 @@
     "netCashPerShare": 1.13,
     "cashPerShare": 10.5,
     "dcfBase": 4.2,
-    "dcfBull": 6.21,
+    "dcfBull": 6.2,
     "dcfBear": 2.69
   },
   "HUT": {
     "ticker": "HUT",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 10.0,
     "source": "multiples_midpoint",
     "spot": 52.46,
@@ -73,7 +73,7 @@
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 161.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 323.51,
@@ -82,11 +82,11 @@
     "compsHigh": 374.47,
     "netCashPerShare": -143.52,
     "cashPerShare": 10.3,
-    "dcfBull": 51.72
+    "dcfBull": 51.53
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 38.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 60.93,
@@ -95,13 +95,13 @@
     "compsHigh": 57.51,
     "netCashPerShare": -1.01,
     "cashPerShare": 2.29,
-    "dcfBase": 29.86,
-    "dcfBull": 37.45,
-    "dcfBear": 20.74
+    "dcfBase": 29.83,
+    "dcfBull": 37.41,
+    "dcfBear": 20.71
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2026-12-04T16:54:53Z",
+    "updatedAt": "2026-12-04T23:50:41Z",
     "centralEstimate": 11.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 13.48,
@@ -110,8 +110,8 @@
     "compsHigh": 15.14,
     "netCashPerShare": 0.86,
     "cashPerShare": 1.97,
-    "dcfBase": 8.08,
-    "dcfBull": 10.61,
+    "dcfBase": 8.07,
+    "dcfBull": 10.6,
     "dcfBear": 5.3
   }
 }
