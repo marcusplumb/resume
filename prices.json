@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:47:27Z",
+  "updatedAt": "2026-12-05T03:51:50Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34587,
@@ -38,7 +38,7 @@
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 159,
+      "priceCents": 141,
       "currency": "USD"
     },
     "CIFR": {
@@ -46,7 +46,7 @@
       "currency": "USD"
     },
     "CLSK": {
-      "priceCents": 561,
+      "priceCents": 497,
       "currency": "USD"
     },
     "CMCSA": {
@@ -77,12 +77,8 @@
       "priceCents": 14254,
       "currency": "USD"
     },
-    "KMI": {
-      "priceCents": 3323,
-      "currency": "USD"
-    },
-    "LC": {
-      "priceCents": 1921,
+    "PANW": {
+      "priceCents": 46661,
       "currency": "USD"
     }
   }
