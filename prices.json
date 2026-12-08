@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:20:21Z",
+  "updatedAt": "2026-12-08T07:08:33Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34946,
@@ -38,7 +38,7 @@
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 141,
+      "priceCents": 135,
       "currency": "USD"
     },
     "CIFR": {
@@ -77,24 +77,24 @@
       "priceCents": 13881,
       "currency": "USD"
     },
-    "HUT": {
-      "priceCents": 5660,
+    "RIOT": {
+      "priceCents": 1754,
       "currency": "USD"
     },
-    "INVH": {
-      "priceCents": 2756,
+    "S": {
+      "priceCents": 3222,
       "currency": "USD"
     },
-    "KMI": {
-      "priceCents": 3303,
+    "SOFI": {
+      "priceCents": 1269,
       "currency": "USD"
     },
-    "LC": {
-      "priceCents": 1921,
+    "SPY": {
+      "priceCents": 72114,
       "currency": "USD"
     },
-    "LNG": {
-      "priceCents": 32056,
+    "TRGP": {
+      "priceCents": 30938,
       "currency": "USD"
     }
   }
