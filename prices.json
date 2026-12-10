@@ -1,100 +1,28 @@
 {
-  "updatedAt": "2026-12-09T17:53:50Z",
+  "updatedAt": "2026-12-10T07:09:30Z",
   "symbols": {
     "AAPL": {
-      "priceCents": 35405,
+      "priceCents": 35227,
       "currency": "USD"
     },
     "AFRM": {
-      "priceCents": 6346,
+      "priceCents": 6240,
       "currency": "USD"
     },
-    "AMH": {
-      "priceCents": 3351,
+    "NEGG": {
+      "priceCents": 963,
       "currency": "USD"
     },
-    "AMZN": {
-      "priceCents": 25943,
+    "NFLX": {
+      "priceCents": 5994,
       "currency": "USD"
     },
-    "AVB": {
-      "priceCents": 18406,
+    "OKE": {
+      "priceCents": 9321,
       "currency": "USD"
     },
-    "BB": {
-      "priceCents": 1112,
-      "currency": "USD"
-    },
-    "BBW": {
-      "priceCents": 2017,
-      "currency": "USD"
-    },
-    "BBWI": {
-      "priceCents": 1700,
-      "currency": "USD"
-    },
-    "BBY": {
-      "priceCents": 10175,
-      "currency": "USD"
-    },
-    "BITF": {
-      "priceCents": 133,
-      "currency": "USD"
-    },
-    "CIFR": {
-      "priceCents": 658,
-      "currency": "USD"
-    },
-    "CLSK": {
-      "priceCents": 472,
-      "currency": "USD"
-    },
-    "CMCSA": {
-      "priceCents": 2731,
-      "currency": "USD"
-    },
-    "CNXN": {
-      "priceCents": 8465,
-      "currency": "USD"
-    },
-    "CRCT": {
-      "priceCents": 967,
-      "currency": "USD"
-    },
-    "CRWD": {
-      "priceCents": 25723,
-      "currency": "USD"
-    },
-    "CTRA": {
-      "priceCents": 3256,
-      "currency": "USD"
-    },
-    "DIS": {
-      "priceCents": 13307,
-      "currency": "USD"
-    },
-    "DKS": {
-      "priceCents": 14148,
-      "currency": "USD"
-    },
-    "INVH": {
-      "priceCents": 2753,
-      "currency": "USD"
-    },
-    "KMI": {
-      "priceCents": 3327,
-      "currency": "USD"
-    },
-    "LC": {
-      "priceCents": 1921,
-      "currency": "USD"
-    },
-    "LNG": {
-      "priceCents": 32579,
-      "currency": "USD"
-    },
-    "MAA": {
-      "priceCents": 11688,
+    "PANW": {
+      "priceCents": 45587,
       "currency": "USD"
     }
   }
