@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:51:00Z",
+  "updatedAt": "2026-12-13T09:48:26Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33865,
@@ -75,14 +75,6 @@
     },
     "DKS": {
       "priceCents": 13366,
-      "currency": "USD"
-    },
-    "ZS": {
-      "priceCents": 25798,
-      "currency": "USD"
-    },
-    "ZUMZ": {
-      "priceCents": 1122,
       "currency": "USD"
     }
   }
