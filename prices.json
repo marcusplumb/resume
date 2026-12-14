@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:23:07Z",
+  "updatedAt": "2026-12-14T15:51:44Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33865,
@@ -77,8 +77,24 @@
       "priceCents": 13366,
       "currency": "USD"
     },
-    "PANW": {
-      "priceCents": 43982,
+    "HOOD": {
+      "priceCents": 6713,
+      "currency": "USD"
+    },
+    "HUT": {
+      "priceCents": 5592,
+      "currency": "USD"
+    },
+    "INVH": {
+      "priceCents": 2724,
+      "currency": "USD"
+    },
+    "KMI": {
+      "priceCents": 3103,
+      "currency": "USD"
+    },
+    "LC": {
+      "priceCents": 1921,
       "currency": "USD"
     }
   }
