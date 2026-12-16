@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-15T12:15:05Z",
+  "updatedAt": "2026-12-16T05:57:17Z",
   "symbols": {
     "AAPL": {
-      "priceCents": 33267,
+      "priceCents": 32768,
       "currency": "USD"
     },
     "AFRM": {
-      "priceCents": 6459,
+      "priceCents": 6430,
       "currency": "USD"
     },
     "AMH": {
-      "priceCents": 3331,
+      "priceCents": 3307,
       "currency": "USD"
     },
     "AMZN": {
-      "priceCents": 25328,
+      "priceCents": 25087,
       "currency": "USD"
     },
     "AVB": {
@@ -22,47 +22,47 @@
       "currency": "USD"
     },
     "BB": {
-      "priceCents": 1066,
+      "priceCents": 1116,
       "currency": "USD"
     },
     "BBW": {
-      "priceCents": 1984,
+      "priceCents": 1957,
       "currency": "USD"
     },
     "BBWI": {
-      "priceCents": 1569,
+      "priceCents": 1495,
       "currency": "USD"
     },
     "BBY": {
-      "priceCents": 9423,
+      "priceCents": 9098,
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 119,
+      "priceCents": 134,
       "currency": "USD"
     },
     "CIFR": {
-      "priceCents": 641,
+      "priceCents": 628,
       "currency": "USD"
     },
     "CLSK": {
-      "priceCents": 425,
+      "priceCents": 435,
       "currency": "USD"
     },
     "CMCSA": {
-      "priceCents": 2611,
+      "priceCents": 2579,
       "currency": "USD"
     },
     "CNXN": {
-      "priceCents": 8200,
+      "priceCents": 8049,
       "currency": "USD"
     },
     "CRCT": {
-      "priceCents": 959,
+      "priceCents": 979,
       "currency": "USD"
     },
     "CRWD": {
-      "priceCents": 22734,
+      "priceCents": 23175,
       "currency": "USD"
     },
     "CTRA": {
@@ -70,31 +70,31 @@
       "currency": "USD"
     },
     "DIS": {
-      "priceCents": 13221,
+      "priceCents": 12972,
       "currency": "USD"
     },
     "DKS": {
-      "priceCents": 13228,
+      "priceCents": 12717,
       "currency": "USD"
     },
-    "HOOD": {
-      "priceCents": 6695,
+    "LNG": {
+      "priceCents": 30416,
       "currency": "USD"
     },
-    "HUT": {
-      "priceCents": 5391,
+    "MAA": {
+      "priceCents": 11665,
       "currency": "USD"
     },
-    "INVH": {
-      "priceCents": 2739,
+    "MARA": {
+      "priceCents": 431,
       "currency": "USD"
     },
-    "KMI": {
-      "priceCents": 3103,
+    "NEGG": {
+      "priceCents": 919,
       "currency": "USD"
     },
-    "LC": {
-      "priceCents": 1921,
+    "NFLX": {
+      "priceCents": 5857,
       "currency": "USD"
     }
   }
