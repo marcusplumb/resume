@@ -2,8 +2,8 @@
   "riskFree": {
     "source": "FRED",
     "series": "DGS5",
-    "valuePct": 4.73,
-    "updatedAt": "2026-12-15T04:58:01Z",
+    "valuePct": 4.7,
+    "updatedAt": "2026-12-16T01:03:19Z",
     "tenor": "5Y"
   },
   "equityRiskPremiumPct": 5.0,
