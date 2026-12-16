@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T16:36:30Z",
+  "updatedAt": "2026-12-16T23:14:22Z",
   "symbols": {
     "AAPL": {
-      "priceCents": 32768,
+      "priceCents": 32657,
       "currency": "USD"
     },
     "AFRM": {
-      "priceCents": 6430,
+      "priceCents": 6615,
       "currency": "USD"
     },
     "AMH": {
-      "priceCents": 3307,
+      "priceCents": 3308,
       "currency": "USD"
     },
     "AMZN": {
-      "priceCents": 25087,
+      "priceCents": 25029,
       "currency": "USD"
     },
     "AVB": {
@@ -22,19 +22,19 @@
       "currency": "USD"
     },
     "BB": {
-      "priceCents": 1116,
+      "priceCents": 1144,
       "currency": "USD"
     },
     "BBW": {
-      "priceCents": 1957,
+      "priceCents": 1865,
       "currency": "USD"
     },
     "BBWI": {
-      "priceCents": 1495,
+      "priceCents": 1477,
       "currency": "USD"
     },
     "BBY": {
-      "priceCents": 9098,
+      "priceCents": 9337,
       "currency": "USD"
     },
     "BITF": {
@@ -42,15 +42,59 @@
       "currency": "USD"
     },
     "CIFR": {
-      "priceCents": 628,
+      "priceCents": 659,
       "currency": "USD"
     },
     "CLSK": {
-      "priceCents": 435,
+      "priceCents": 446,
       "currency": "USD"
     },
     "CMCSA": {
-      "priceCents": 2579,
+      "priceCents": 2559,
+      "currency": "USD"
+    },
+    "CNXN": {
+      "priceCents": 8160,
+      "currency": "USD"
+    },
+    "CRCT": {
+      "priceCents": 1008,
+      "currency": "USD"
+    },
+    "CRWD": {
+      "priceCents": 23513,
+      "currency": "USD"
+    },
+    "CTRA": {
+      "priceCents": 3256,
+      "currency": "USD"
+    },
+    "DIS": {
+      "priceCents": 12624,
+      "currency": "USD"
+    },
+    "DKS": {
+      "priceCents": 12823,
+      "currency": "USD"
+    },
+    "HUT": {
+      "priceCents": 5720,
+      "currency": "USD"
+    },
+    "INVH": {
+      "priceCents": 2710,
+      "currency": "USD"
+    },
+    "KMI": {
+      "priceCents": 3092,
+      "currency": "USD"
+    },
+    "LC": {
+      "priceCents": 1921,
+      "currency": "USD"
+    },
+    "LNG": {
+      "priceCents": 30097,
       "currency": "USD"
     }
   }
