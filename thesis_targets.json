@@ -1,7 +1,7 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 37.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 33.08,
@@ -16,7 +16,7 @@
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 13.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 11.44,
@@ -31,7 +31,7 @@
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 38.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 18.65,
@@ -46,7 +46,7 @@
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 13.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 26.96,
@@ -61,7 +61,7 @@
   },
   "HUT": {
     "ticker": "HUT",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 11.0,
     "source": "multiples_midpoint",
     "spot": 57.2,
@@ -73,7 +73,7 @@
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 154.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 300.97,
@@ -86,7 +86,7 @@
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 38.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 58.57,
@@ -101,15 +101,15 @@
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2026-12-17T02:17:13Z",
+    "updatedAt": "2026-12-17T09:38:49Z",
     "centralEstimate": 11.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
-    "spot": 12.69,
+    "spot": 11.98,
     "dcfModel": "FCFE",
-    "compsLow": 8.47,
-    "compsHigh": 14.25,
-    "netCashPerShare": 0.81,
-    "cashPerShare": 1.86,
+    "compsLow": 8.0,
+    "compsHigh": 13.46,
+    "netCashPerShare": 0.77,
+    "cashPerShare": 1.75,
     "dcfBase": 8.22,
     "dcfBull": 10.81,
     "dcfBear": 5.39
