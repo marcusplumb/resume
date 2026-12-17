@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:14:32Z",
+  "updatedAt": "2026-12-17T09:50:10Z",
   "symbols": {
     "AAPL": {
       "priceCents": 32657,
@@ -77,24 +77,20 @@
       "priceCents": 12823,
       "currency": "USD"
     },
-    "RIOT": {
-      "priceCents": 1674,
+    "NEGG": {
+      "priceCents": 860,
       "currency": "USD"
     },
-    "S": {
-      "priceCents": 3185,
+    "NFLX": {
+      "priceCents": 5960,
       "currency": "USD"
     },
-    "SOFI": {
-      "priceCents": 1198,
+    "OKE": {
+      "priceCents": 8552,
       "currency": "USD"
     },
-    "SPY": {
-      "priceCents": 69615,
-      "currency": "USD"
-    },
-    "TRGP": {
-      "priceCents": 29050,
+    "PANW": {
+      "priceCents": 45527,
       "currency": "USD"
     }
   }
