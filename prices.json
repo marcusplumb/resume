@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:50:30Z",
+  "updatedAt": "2026-12-18T15:24:46Z",
   "symbols": {
     "AAPL": {
       "priceCents": 32873,
@@ -77,10 +77,6 @@
       "priceCents": 12832,
       "currency": "USD"
     },
-    "LNG": {
-      "priceCents": 30567,
-      "currency": "USD"
-    },
     "MAA": {
       "priceCents": 11786,
       "currency": "USD"
@@ -95,6 +91,10 @@
     },
     "NFLX": {
       "priceCents": 6048,
+      "currency": "USD"
+    },
+    "OKE": {
+      "priceCents": 8855,
       "currency": "USD"
     }
   }
