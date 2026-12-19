@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:35:15Z",
+  "updatedAt": "2026-12-19T23:25:40Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33776,
@@ -77,24 +77,8 @@
       "priceCents": 13181,
       "currency": "USD"
     },
-    "SOFI": {
-      "priceCents": 1313,
-      "currency": "USD"
-    },
-    "SPY": {
-      "priceCents": 72739,
-      "currency": "USD"
-    },
-    "TRGP": {
-      "priceCents": 30566,
-      "currency": "USD"
-    },
-    "UPST": {
-      "priceCents": 1797,
-      "currency": "USD"
-    },
-    "WBD": {
-      "priceCents": 3095,
+    "PANW": {
+      "priceCents": 48745,
       "currency": "USD"
     }
   }
