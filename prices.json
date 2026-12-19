@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:49:59Z",
+  "updatedAt": "2026-12-19T20:35:15Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33776,
@@ -77,24 +77,24 @@
       "priceCents": 13181,
       "currency": "USD"
     },
-    "LNG": {
-      "priceCents": 30663,
+    "SOFI": {
+      "priceCents": 1313,
       "currency": "USD"
     },
-    "MAA": {
-      "priceCents": 11700,
+    "SPY": {
+      "priceCents": 72739,
       "currency": "USD"
     },
-    "MARA": {
-      "priceCents": 504,
+    "TRGP": {
+      "priceCents": 30566,
       "currency": "USD"
     },
-    "NEGG": {
-      "priceCents": 961,
+    "UPST": {
+      "priceCents": 1797,
       "currency": "USD"
     },
-    "NFLX": {
-      "priceCents": 6153,
+    "WBD": {
+      "priceCents": 3095,
       "currency": "USD"
     }
   }
