@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:10:33Z",
+  "updatedAt": "2026-12-19T02:02:36Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33776,
@@ -38,7 +38,7 @@
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 144,
+      "priceCents": 152,
       "currency": "USD"
     },
     "CIFR": {
@@ -77,24 +77,20 @@
       "priceCents": 13181,
       "currency": "USD"
     },
-    "S": {
-      "priceCents": 3401,
+    "MAA": {
+      "priceCents": 11700,
       "currency": "USD"
     },
-    "SOFI": {
-      "priceCents": 1313,
+    "MARA": {
+      "priceCents": 504,
       "currency": "USD"
     },
-    "SPY": {
-      "priceCents": 72739,
+    "NEGG": {
+      "priceCents": 961,
       "currency": "USD"
     },
-    "TRGP": {
-      "priceCents": 30566,
-      "currency": "USD"
-    },
-    "UPST": {
-      "priceCents": 1797,
+    "NFLX": {
+      "priceCents": 6153,
       "currency": "USD"
     }
   }
