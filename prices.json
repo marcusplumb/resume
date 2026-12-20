@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:25:40Z",
+  "updatedAt": "2026-12-20T02:02:24Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33776,
@@ -77,8 +77,24 @@
       "priceCents": 13181,
       "currency": "USD"
     },
-    "PANW": {
-      "priceCents": 48745,
+    "MAA": {
+      "priceCents": 11700,
+      "currency": "USD"
+    },
+    "MARA": {
+      "priceCents": 504,
+      "currency": "USD"
+    },
+    "NEGG": {
+      "priceCents": 961,
+      "currency": "USD"
+    },
+    "NFLX": {
+      "priceCents": 6153,
+      "currency": "USD"
+    },
+    "OKE": {
+      "priceCents": 8974,
       "currency": "USD"
     }
   }
