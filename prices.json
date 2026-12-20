@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:58:01Z",
+  "updatedAt": "2026-12-20T21:01:02Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33776,
@@ -23,6 +23,78 @@
     },
     "BB": {
       "priceCents": 1272,
+      "currency": "USD"
+    },
+    "BBW": {
+      "priceCents": 1999,
+      "currency": "USD"
+    },
+    "BBWI": {
+      "priceCents": 1502,
+      "currency": "USD"
+    },
+    "BBY": {
+      "priceCents": 9592,
+      "currency": "USD"
+    },
+    "BITF": {
+      "priceCents": 152,
+      "currency": "USD"
+    },
+    "CIFR": {
+      "priceCents": 784,
+      "currency": "USD"
+    },
+    "CLSK": {
+      "priceCents": 550,
+      "currency": "USD"
+    },
+    "CMCSA": {
+      "priceCents": 2662,
+      "currency": "USD"
+    },
+    "CNXN": {
+      "priceCents": 8426,
+      "currency": "USD"
+    },
+    "CRCT": {
+      "priceCents": 1051,
+      "currency": "USD"
+    },
+    "CRWD": {
+      "priceCents": 25514,
+      "currency": "USD"
+    },
+    "CTRA": {
+      "priceCents": 3256,
+      "currency": "USD"
+    },
+    "DIS": {
+      "priceCents": 12912,
+      "currency": "USD"
+    },
+    "DKS": {
+      "priceCents": 13181,
+      "currency": "USD"
+    },
+    "LC": {
+      "priceCents": 1921,
+      "currency": "USD"
+    },
+    "LNG": {
+      "priceCents": 30663,
+      "currency": "USD"
+    },
+    "MAA": {
+      "priceCents": 11700,
+      "currency": "USD"
+    },
+    "MARA": {
+      "priceCents": 504,
+      "currency": "USD"
+    },
+    "NEGG": {
+      "priceCents": 961,
       "currency": "USD"
     }
   }
