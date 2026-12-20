@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:52:53Z",
+  "updatedAt": "2026-12-20T13:50:12Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33776,
@@ -63,6 +63,38 @@
     },
     "CRWD": {
       "priceCents": 25514,
+      "currency": "USD"
+    },
+    "CTRA": {
+      "priceCents": 3256,
+      "currency": "USD"
+    },
+    "DIS": {
+      "priceCents": 12912,
+      "currency": "USD"
+    },
+    "DKS": {
+      "priceCents": 13181,
+      "currency": "USD"
+    },
+    "MAA": {
+      "priceCents": 11700,
+      "currency": "USD"
+    },
+    "MARA": {
+      "priceCents": 504,
+      "currency": "USD"
+    },
+    "NEGG": {
+      "priceCents": 961,
+      "currency": "USD"
+    },
+    "NFLX": {
+      "priceCents": 6153,
+      "currency": "USD"
+    },
+    "OKE": {
+      "priceCents": 8974,
       "currency": "USD"
     }
   }
