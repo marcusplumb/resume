@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T13:33:37Z",
+  "updatedAt": "2026-12-21T21:48:02Z",
   "symbols": {
     "AAPL": {
-      "priceCents": 33776,
+      "priceCents": 34201,
       "currency": "USD"
     },
     "AFRM": {
-      "priceCents": 6831,
+      "priceCents": 6778,
       "currency": "USD"
     },
     "AMH": {
-      "priceCents": 3282,
+      "priceCents": 3302,
       "currency": "USD"
     },
     "AMZN": {
-      "priceCents": 26438,
+      "priceCents": 26962,
       "currency": "USD"
     },
     "AVB": {
@@ -22,19 +22,19 @@
       "currency": "USD"
     },
     "BB": {
-      "priceCents": 1272,
+      "priceCents": 1339,
       "currency": "USD"
     },
     "BBW": {
-      "priceCents": 1999,
+      "priceCents": 1969,
       "currency": "USD"
     },
     "BBWI": {
-      "priceCents": 1502,
+      "priceCents": 1392,
       "currency": "USD"
     },
     "BBY": {
-      "priceCents": 9592,
+      "priceCents": 9188,
       "currency": "USD"
     },
     "BITF": {
@@ -42,27 +42,27 @@
       "currency": "USD"
     },
     "CIFR": {
-      "priceCents": 784,
+      "priceCents": 735,
       "currency": "USD"
     },
     "CLSK": {
-      "priceCents": 550,
+      "priceCents": 511,
       "currency": "USD"
     },
     "CMCSA": {
-      "priceCents": 2662,
+      "priceCents": 2623,
       "currency": "USD"
     },
     "CNXN": {
-      "priceCents": 8426,
+      "priceCents": 8292,
       "currency": "USD"
     },
     "CRCT": {
-      "priceCents": 1051,
+      "priceCents": 1037,
       "currency": "USD"
     },
     "CRWD": {
-      "priceCents": 25514,
+      "priceCents": 25612,
       "currency": "USD"
     },
     "CTRA": {
@@ -70,15 +70,31 @@
       "currency": "USD"
     },
     "DIS": {
-      "priceCents": 12912,
+      "priceCents": 13073,
       "currency": "USD"
     },
     "DKS": {
-      "priceCents": 13181,
+      "priceCents": 12950,
       "currency": "USD"
     },
-    "LC": {
-      "priceCents": 1921,
+    "MARA": {
+      "priceCents": 457,
+      "currency": "USD"
+    },
+    "NEGG": {
+      "priceCents": 891,
+      "currency": "USD"
+    },
+    "NFLX": {
+      "priceCents": 6307,
+      "currency": "USD"
+    },
+    "OKE": {
+      "priceCents": 9118,
+      "currency": "USD"
+    },
+    "PANW": {
+      "priceCents": 49326,
       "currency": "USD"
     }
   }
