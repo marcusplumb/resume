@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:48:02Z",
+  "updatedAt": "2026-12-22T02:53:30Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34201,
@@ -38,7 +38,7 @@
       "currency": "USD"
     },
     "BITF": {
-      "priceCents": 152,
+      "priceCents": 142,
       "currency": "USD"
     },
     "CIFR": {
@@ -75,26 +75,6 @@
     },
     "DKS": {
       "priceCents": 12950,
-      "currency": "USD"
-    },
-    "MARA": {
-      "priceCents": 457,
-      "currency": "USD"
-    },
-    "NEGG": {
-      "priceCents": 891,
-      "currency": "USD"
-    },
-    "NFLX": {
-      "priceCents": 6307,
-      "currency": "USD"
-    },
-    "OKE": {
-      "priceCents": 9118,
-      "currency": "USD"
-    },
-    "PANW": {
-      "priceCents": 49326,
       "currency": "USD"
     }
   }
