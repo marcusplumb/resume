@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:55:22Z",
+  "updatedAt": "2026-12-23T15:17:42Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34154,
@@ -67,6 +67,34 @@
     },
     "CTRA": {
       "priceCents": 3256,
+      "currency": "USD"
+    },
+    "DIS": {
+      "priceCents": 13215,
+      "currency": "USD"
+    },
+    "DKS": {
+      "priceCents": 12916,
+      "currency": "USD"
+    },
+    "RIOT": {
+      "priceCents": 1724,
+      "currency": "USD"
+    },
+    "S": {
+      "priceCents": 3402,
+      "currency": "USD"
+    },
+    "SOFI": {
+      "priceCents": 1298,
+      "currency": "USD"
+    },
+    "SPY": {
+      "priceCents": 72870,
+      "currency": "USD"
+    },
+    "TRGP": {
+      "priceCents": 31231,
       "currency": "USD"
     }
   }
