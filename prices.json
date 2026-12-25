@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:37:12Z",
+  "updatedAt": "2026-12-25T18:57:36Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34567,
@@ -75,26 +75,6 @@
     },
     "DKS": {
       "priceCents": 12723,
-      "currency": "USD"
-    },
-    "PYPL": {
-      "priceCents": 5717,
-      "currency": "USD"
-    },
-    "RIOT": {
-      "priceCents": 1763,
-      "currency": "USD"
-    },
-    "S": {
-      "priceCents": 3457,
-      "currency": "USD"
-    },
-    "SOFI": {
-      "priceCents": 1336,
-      "currency": "USD"
-    },
-    "SPY": {
-      "priceCents": 74023,
       "currency": "USD"
     }
   }
