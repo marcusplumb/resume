@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:03:30Z",
+  "updatedAt": "2026-12-25T05:42:38Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34567,
@@ -71,30 +71,6 @@
     },
     "DIS": {
       "priceCents": 13627,
-      "currency": "USD"
-    },
-    "DKS": {
-      "priceCents": 12723,
-      "currency": "USD"
-    },
-    "KMI": {
-      "priceCents": 3406,
-      "currency": "USD"
-    },
-    "LC": {
-      "priceCents": 1921,
-      "currency": "USD"
-    },
-    "LNG": {
-      "priceCents": 31460,
-      "currency": "USD"
-    },
-    "MAA": {
-      "priceCents": 12354,
-      "currency": "USD"
-    },
-    "MARA": {
-      "priceCents": 490,
       "currency": "USD"
     }
   }
