@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:46:00Z",
+  "updatedAt": "2026-12-26T23:02:12Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34567,
@@ -75,26 +75,6 @@
     },
     "DKS": {
       "priceCents": 12723,
-      "currency": "USD"
-    },
-    "LC": {
-      "priceCents": 1921,
-      "currency": "USD"
-    },
-    "LNG": {
-      "priceCents": 31460,
-      "currency": "USD"
-    },
-    "MAA": {
-      "priceCents": 12354,
-      "currency": "USD"
-    },
-    "MARA": {
-      "priceCents": 490,
-      "currency": "USD"
-    },
-    "NEGG": {
-      "priceCents": 852,
       "currency": "USD"
     }
   }
