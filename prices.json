@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:23:36Z",
+  "updatedAt": "2026-12-27T09:00:58Z",
   "symbols": {
     "AAPL": {
       "priceCents": 34567,
@@ -77,10 +77,6 @@
       "priceCents": 12723,
       "currency": "USD"
     },
-    "SPY": {
-      "priceCents": 74023,
-      "currency": "USD"
-    },
     "TRGP": {
       "priceCents": 31652,
       "currency": "USD"
@@ -95,6 +91,10 @@
     },
     "WMB": {
       "priceCents": 7481,
+      "currency": "USD"
+    },
+    "ZS": {
+      "priceCents": 28942,
       "currency": "USD"
     }
   }
