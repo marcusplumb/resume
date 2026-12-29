@@ -1,13 +1,13 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
         "label": "Base",
         "cashFlowModel": "FCFE",
-        "spot": 34.26,
+        "spot": 34.1,
         "shares": 359180000.0,
         "discountRatePct": 9.905000000000001,
         "costOfEquityPct": 9.905000000000001,
@@ -105,7 +105,7 @@
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 34.26,
+        "spot": 34.1,
         "shares": 359180000.0,
         "discountRatePct": 9.905000000000001,
         "costOfEquityPct": 9.905000000000001,
@@ -203,7 +203,7 @@
       "bear": {
         "label": "Bear",
         "cashFlowModel": "FCFE",
-        "spot": 34.26,
+        "spot": 34.1,
         "shares": 359180000.0,
         "discountRatePct": 9.905000000000001,
         "costOfEquityPct": 9.905000000000001,
@@ -302,13 +302,13 @@
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
         "label": "Base",
         "cashFlowModel": "FCFE",
-        "spot": 13.06,
+        "spot": 13.04,
         "shares": 586100000.0,
         "discountRatePct": 13.255,
         "costOfEquityPct": 13.255,
@@ -420,7 +420,7 @@
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 13.06,
+        "spot": 13.04,
         "shares": 586100000.0,
         "discountRatePct": 13.255,
         "costOfEquityPct": 13.255,
@@ -532,7 +532,7 @@
       "bear": {
         "label": "Bear",
         "cashFlowModel": "FCFE",
-        "spot": 13.06,
+        "spot": 13.04,
         "shares": 586100000.0,
         "discountRatePct": 13.255,
         "costOfEquityPct": 13.255,
@@ -645,13 +645,13 @@
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
         "label": "Base",
         "cashFlowModel": "FCFE",
-        "spot": 19.63,
+        "spot": 19.37,
         "shares": 12319300.0,
         "discountRatePct": 10.915,
         "costOfEquityPct": 10.915,
@@ -763,7 +763,7 @@
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 19.63,
+        "spot": 19.37,
         "shares": 12319300.0,
         "discountRatePct": 10.915,
         "costOfEquityPct": 10.915,
@@ -875,7 +875,7 @@
       "bear": {
         "label": "Bear",
         "cashFlowModel": "FCFE",
-        "spot": 19.63,
+        "spot": 19.37,
         "shares": 12319300.0,
         "discountRatePct": 10.915,
         "costOfEquityPct": 10.915,
@@ -988,7 +988,7 @@
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
@@ -1376,13 +1376,13 @@
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 314.6,
+        "spot": 314.16,
         "shares": 209552000.0,
         "discountRatePct": 10.86,
         "costOfEquityPct": 10.86,
@@ -1488,7 +1488,7 @@
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
@@ -1831,7 +1831,7 @@
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2026-12-28T16:26:03Z",
+    "updatedAt": "2026-12-29T01:01:00Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
