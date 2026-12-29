@@ -1,7 +1,7 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 36.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 34.1,
@@ -16,7 +16,7 @@
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 15.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 13.04,
@@ -31,7 +31,7 @@
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 38.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 19.37,
@@ -46,7 +46,7 @@
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 12.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 26.96,
@@ -61,19 +61,19 @@
   },
   "HUT": {
     "ticker": "HUT",
-    "updatedAt": "2026-12-29T08:12:30Z",
-    "centralEstimate": 10.5,
+    "updatedAt": "2026-12-29T17:09:01Z",
+    "centralEstimate": 11.0,
     "source": "multiples_midpoint",
-    "spot": 57.06,
+    "spot": 58.62,
     "dcfModel": "FCFE",
-    "compsLow": 10.74,
-    "compsHigh": 10.74,
-    "netCashPerShare": -1.34,
-    "cashPerShare": 0.82
+    "compsLow": 11.03,
+    "compsHigh": 11.03,
+    "netCashPerShare": -1.38,
+    "cashPerShare": 0.84
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 157.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 314.16,
@@ -86,7 +86,7 @@
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 40.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 65.59,
@@ -101,7 +101,7 @@
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2026-12-29T08:12:30Z",
+    "updatedAt": "2026-12-29T17:09:01Z",
     "centralEstimate": 11.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 13.15,
