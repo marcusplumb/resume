@@ -1,7 +1,7 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 36.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 33.64,
@@ -16,7 +16,7 @@
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 15.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 12.95,
@@ -31,7 +31,7 @@
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 39.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 19.88,
@@ -46,7 +46,7 @@
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 12.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 26.96,
@@ -61,7 +61,7 @@
   },
   "HUT": {
     "ticker": "HUT",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 11.0,
     "source": "multiples_midpoint",
     "spot": 58.62,
@@ -73,7 +73,7 @@
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 159.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 318.12,
@@ -86,22 +86,22 @@
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2026-12-30T06:04:06Z",
-    "centralEstimate": 40.0,
+    "updatedAt": "2026-12-30T14:08:37Z",
+    "centralEstimate": 39.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
-    "spot": 64.6,
+    "spot": 63.03,
     "dcfModel": "FCFE",
-    "compsLow": 22.95,
-    "compsHigh": 60.98,
-    "netCashPerShare": -1.07,
-    "cashPerShare": 2.43,
+    "compsLow": 22.39,
+    "compsHigh": 59.49,
+    "netCashPerShare": -1.04,
+    "cashPerShare": 2.37,
     "dcfBase": 29.98,
     "dcfBull": 37.61,
     "dcfBear": 20.82
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2026-12-30T06:04:06Z",
+    "updatedAt": "2026-12-30T14:08:37Z",
     "centralEstimate": 11.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 13.15,
