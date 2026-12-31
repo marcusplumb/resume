@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:52:26Z",
+  "updatedAt": "2026-12-31T17:32:36Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33998,
@@ -75,6 +75,26 @@
     },
     "DKS": {
       "priceCents": 12393,
+      "currency": "USD"
+    },
+    "SPY": {
+      "priceCents": 72961,
+      "currency": "USD"
+    },
+    "TRGP": {
+      "priceCents": 31868,
+      "currency": "USD"
+    },
+    "UPST": {
+      "priceCents": 1706,
+      "currency": "USD"
+    },
+    "WBD": {
+      "priceCents": 3095,
+      "currency": "USD"
+    },
+    "WMB": {
+      "priceCents": 7404,
       "currency": "USD"
     }
   }
