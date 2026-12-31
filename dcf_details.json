@@ -1,23 +1,23 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
         "label": "Base",
         "cashFlowModel": "FCFE",
-        "spot": 33.64,
+        "spot": 33.26,
         "shares": 359180000.0,
-        "discountRatePct": 9.915,
-        "costOfEquityPct": 9.915,
+        "discountRatePct": 9.934999999999999,
+        "costOfEquityPct": 9.934999999999999,
         "costOfDebtPct": 3.913481680642947,
         "terminalGrowthPct": 2.5,
         "taxRatePct": 5.0,
-        "pvFcfeMn": 16844.280740656533,
+        "pvFcfeMn": 16798.03650890963,
         "netCashEffectiveMn": -5082.137,
-        "equityValueMn": 11762.143740656535,
-        "price": 32.7472,
+        "equityValueMn": 11715.89950890963,
+        "price": 32.6185,
         "segmentOrder": [
           "singleFamilyRentals"
         ],
@@ -37,7 +37,7 @@
             "capexMn": 234.73573199999998,
             "deltaNwcMn": 0.4657455000000006,
             "fcfeMn": 1084.6123124071014,
-            "pvMn": 986.7737000474015
+            "pvMn": 986.5941805677003
           },
           {
             "year": 2,
@@ -51,7 +51,7 @@
             "capexMn": 246.4725186,
             "deltaNwcMn": 0.48903277500000186,
             "fcfeMn": 1167.9202099921015,
-            "pvMn": 966.7167536103291
+            "pvMn": 966.3650443936804
           },
           {
             "year": 3,
@@ -65,7 +65,7 @@
             "capexMn": 257.563781937,
             "deltaNwcMn": 0.46213597237499826,
             "fcfeMn": 1249.5243756071889,
-            "pvMn": 940.9658021561971
+            "pvMn": 940.4523380401155
           },
           {
             "year": 4,
@@ -79,7 +79,7 @@
             "capexMn": 267.86633321448,
             "deltaNwcMn": 0.42927296989500086,
             "fcfeMn": 1328.4146831793805,
-            "pvMn": 910.1349884148881
+            "pvMn": 909.4728614102825
           },
           {
             "year": 5,
@@ -93,29 +93,29 @@
             "capexMn": 278.5809865430592,
             "deltaNwcMn": 0.4464438886908013,
             "fcfeMn": 1411.2574980015972,
-            "pvMn": 879.6733622891462
+            "pvMn": 878.8734774934418
           },
           {
             "year": "TV",
-            "fcfeMn": 19508.27964196409,
-            "pvMn": 12160.01613413857
+            "fcfeMn": 19455.802763303796,
+            "pvMn": 12116.27860700441
           }
         ]
       },
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 33.64,
+        "spot": 33.26,
         "shares": 359180000.0,
-        "discountRatePct": 9.915,
-        "costOfEquityPct": 9.915,
+        "discountRatePct": 9.934999999999999,
+        "costOfEquityPct": 9.934999999999999,
         "costOfDebtPct": 3.913481680642947,
         "terminalGrowthPct": 3.0,
         "taxRatePct": 5.0,
-        "pvFcfeMn": 18570.304048927628,
+        "pvFcfeMn": 18515.611410913774,
         "netCashEffectiveMn": -5082.137,
-        "equityValueMn": 13488.167048927628,
-        "price": 37.5527,
+        "equityValueMn": 13433.474410913772,
+        "price": 37.4004,
         "segmentOrder": [
           "singleFamilyRentals"
         ],
@@ -135,7 +135,7 @@
             "capexMn": 256.71891960000005,
             "deltaNwcMn": 0.5588946000000021,
             "fcfeMn": 1095.6877403971016,
-            "pvMn": 996.8500572234013
+            "pvMn": 996.6687045955351
           },
           {
             "year": 2,
@@ -149,7 +149,7 @@
             "capexMn": 272.122054776,
             "deltaNwcMn": 0.5924282759999997,
             "fcfeMn": 1192.7926963759014,
-            "pvMn": 987.3043323553932
+            "pvMn": 986.9451330014667
           },
           {
             "year": 3,
@@ -163,7 +163,7 @@
             "capexMn": 287.08876778868006,
             "deltaNwcMn": 0.5756428081800014,
             "fcfeMn": 1289.9465891658774,
-            "pvMn": 971.406121167739
+            "pvMn": 970.8760464464061
           },
           {
             "year": 4,
@@ -177,7 +177,7 @@
             "capexMn": 301.44320617811405,
             "deltaNwcMn": 0.552093784209001,
             "fcfeMn": 1386.0896660206354,
-            "pvMn": 949.6497728453204
+            "pvMn": 948.9588986700362
           },
           {
             "year": 5,
@@ -191,29 +191,29 @@
             "capexMn": 315.00815045612916,
             "deltaNwcMn": 0.521728626077504,
             "fcfeMn": 1480.1471235674016,
-            "pvMn": 922.6140507419085
+            "pvMn": 921.7751200852257
           },
           {
             "year": "TV",
-            "fcfeMn": 22047.021507945392,
-            "pvMn": 13742.479714593866
+            "fcfeMn": 21983.439614627598,
+            "pvMn": 13690.387508115105
           }
         ]
       },
       "bear": {
         "label": "Bear",
         "cashFlowModel": "FCFE",
-        "spot": 33.64,
+        "spot": 33.26,
         "shares": 359180000.0,
-        "discountRatePct": 9.915,
-        "costOfEquityPct": 9.915,
+        "discountRatePct": 9.934999999999999,
+        "costOfEquityPct": 9.934999999999999,
         "costOfDebtPct": 3.913481680642947,
         "terminalGrowthPct": 2.0,
         "taxRatePct": 5.0,
-        "pvFcfeMn": 13931.678447553102,
+        "pvFcfeMn": 13896.277200693681,
         "netCashEffectiveMn": -5082.137,
-        "equityValueMn": 8849.541447553103,
-        "price": 24.6382,
+        "equityValueMn": 8814.140200693682,
+        "price": 24.5396,
         "segmentOrder": [
           "singleFamilyRentals"
         ],
@@ -233,7 +233,7 @@
             "capexMn": 211.0758606,
             "deltaNwcMn": 0.33533676000000057,
             "fcfeMn": 1043.1609629071015,
-            "pvMn": 949.0615138125838
+            "pvMn": 948.8888551481343
           },
           {
             "year": 2,
@@ -247,7 +247,7 @@
             "capexMn": 217.408136418,
             "deltaNwcMn": 0.3453968627999995,
             "fcfeMn": 1089.5827949576515,
-            "pvMn": 901.8749168988634
+            "pvMn": 901.5467983270553
           },
           {
             "year": 3,
@@ -261,7 +261,7 @@
             "capexMn": 222.84333982844998,
             "deltaNwcMn": 0.29646564057000013,
             "fcfeMn": 1131.2851486799664,
-            "pvMn": 851.9246668379384
+            "pvMn": 851.459790489591
           },
           {
             "year": 4,
@@ -275,7 +275,7 @@
             "capexMn": 227.300206625019,
             "deltaNwcMn": 0.24310182526740043,
             "fcfeMn": 1167.6113306737088,
-            "pvMn": 799.9640009792861
+            "pvMn": 799.382023828091
           },
           {
             "year": 5,
@@ -289,12 +289,12 @@
             "capexMn": 231.8462107575194,
             "deltaNwcMn": 0.24796386177274954,
             "fcfeMn": 1204.801047903116,
-            "pvMn": 750.983707933661
+            "pvMn": 750.3008403198974
           },
           {
             "year": "TV",
-            "fcfeMn": 15526.17901277547,
-            "pvMn": 9677.869641090769
+            "fcfeMn": 15487.045606316047,
+            "pvMn": 9644.698892580913
           }
         ]
       }
@@ -302,23 +302,23 @@
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
         "label": "Base",
         "cashFlowModel": "FCFE",
-        "spot": 12.95,
+        "spot": 14.46,
         "shares": 586100000.0,
-        "discountRatePct": 13.265,
-        "costOfEquityPct": 13.265,
+        "discountRatePct": 13.285,
+        "costOfEquityPct": 13.285,
         "costOfDebtPct": 2.0624472960586617,
         "terminalGrowthPct": 2.5,
         "taxRatePct": 25.0,
-        "pvFcfeMn": 657.5377115397314,
+        "pvFcfeMn": 656.2142340581144,
         "netCashEffectiveMn": 49.9,
-        "equityValueMn": 707.4377115397314,
-        "price": 1.207,
+        "equityValueMn": 706.1142340581144,
+        "price": 1.2048,
         "segmentOrder": [
           "cybersecurity",
           "iot",
@@ -344,7 +344,7 @@
             "capexMn": 18.488357999999998,
             "deltaNwcMn": 0.3597859999999997,
             "fcfeMn": 42.441055771310715,
-            "pvMn": 37.47058294381382
+            "pvMn": 37.46396766677911
           },
           {
             "year": 2,
@@ -360,7 +360,7 @@
             "capexMn": 19.553788800000003,
             "deltaNwcMn": 0.35514360000000167,
             "fcfeMn": 54.886169571310724,
-            "pvMn": 42.78302263682537
+            "pvMn": 42.76791763755676
           },
           {
             "year": 3,
@@ -376,7 +376,7 @@
             "capexMn": 20.567514870000004,
             "deltaNwcMn": 0.3379086899999999,
             "fcfeMn": 65.65740076756073,
-            "pvMn": 45.18523007767858
+            "pvMn": 45.161302503888095
           },
           {
             "year": 4,
@@ -392,7 +392,7 @@
             "capexMn": 21.586151322540005,
             "deltaNwcMn": 0.3395454841800012,
             "fcfeMn": 74.49019983133824,
-            "pvMn": 45.260174291956325
+            "pvMn": 45.22822076592436
           },
           {
             "year": 5,
@@ -408,29 +408,29 @@
             "capexMn": 22.494334376026806,
             "deltaNwcMn": 0.3027276844955997,
             "fcfeMn": 86.25455659092236,
-            "pvMn": 46.270415597143945
+            "pvMn": 46.2295857602028
           },
           {
             "year": "TV",
-            "fcfeMn": 821.2811937361394,
-            "pvMn": 440.56828599231335
+            "fcfeMn": 819.7581873499806,
+            "pvMn": 439.36323972376323
           }
         ]
       },
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 12.95,
+        "spot": 14.46,
         "shares": 586100000.0,
-        "discountRatePct": 13.265,
-        "costOfEquityPct": 13.265,
+        "discountRatePct": 13.285,
+        "costOfEquityPct": 13.285,
         "costOfDebtPct": 2.0624472960586617,
         "terminalGrowthPct": 3.0,
         "taxRatePct": 24.0,
-        "pvFcfeMn": 936.594276088847,
+        "pvFcfeMn": 934.6150851025006,
         "netCashEffectiveMn": 49.9,
-        "equityValueMn": 986.4942760888471,
-        "price": 1.6832,
+        "equityValueMn": 984.5150851025006,
+        "price": 1.6798,
         "segmentOrder": [
           "cybersecurity",
           "iot",
@@ -456,7 +456,7 @@
             "capexMn": 19.202127000000004,
             "deltaNwcMn": 0.5977090000000018,
             "fcfeMn": 54.05507478159488,
-            "pvMn": 47.72442924256821
+            "pvMn": 47.71600369121674
           },
           {
             "year": 2,
@@ -472,7 +472,7 @@
             "capexMn": 20.98324179,
             "deltaNwcMn": 0.5937049299999986,
             "fcfeMn": 72.73930608299489,
-            "pvMn": 56.69929971506704
+            "pvMn": 56.67928142678486
           },
           {
             "year": 3,
@@ -488,7 +488,7 @@
             "capexMn": 22.68730434600001,
             "deltaNwcMn": 0.5680208520000027,
             "fcfeMn": 90.49675998459492,
-            "pvMn": 62.27960402612653
+            "pvMn": 62.24662422678909
           },
           {
             "year": 4,
@@ -504,7 +504,7 @@
             "capexMn": 24.246837035820004,
             "deltaNwcMn": 0.5198442299399995,
             "fcfeMn": 103.1855215299793,
-            "pvMn": 62.695424356862986
+            "pvMn": 62.65116160477217
           },
           {
             "year": 5,
@@ -520,29 +520,29 @@
             "capexMn": 25.71482835001081,
             "deltaNwcMn": 0.4893304380636021,
             "fcfeMn": 119.47619170358317,
-            "pvMn": 64.09183772525053
+            "pvMn": 64.0352819487396
           },
           {
             "year": "TV",
-            "fcfeMn": 1198.8356303428218,
-            "pvMn": 643.1036810229716
+            "fcfeMn": 1196.504399170546,
+            "pvMn": 641.2867322041982
           }
         ]
       },
       "bear": {
         "label": "Bear",
         "cashFlowModel": "FCFE",
-        "spot": 12.95,
+        "spot": 14.46,
         "shares": 586100000.0,
-        "discountRatePct": 13.265,
-        "costOfEquityPct": 13.265,
+        "discountRatePct": 13.285,
+        "costOfEquityPct": 13.285,
         "costOfDebtPct": 2.0624472960586617,
         "terminalGrowthPct": 2.0,
         "taxRatePct": 26.0,
-        "pvFcfeMn": 307.6378498729331,
+        "pvFcfeMn": 307.07111221823413,
         "netCashEffectiveMn": 49.9,
-        "equityValueMn": 357.53784987293307,
-        "price": 0.61,
+        "equityValueMn": 356.9711122182341,
+        "price": 0.6091,
         "segmentOrder": [
           "cybersecurity",
           "iot",
@@ -568,7 +568,7 @@
             "capexMn": 20.645623250000003,
             "deltaNwcMn": 0.11489940000000054,
             "fcfeMn": 28.71782035102658,
-            "pvMn": 25.354540547412338
+            "pvMn": 25.350064307742937
           },
           {
             "year": 2,
@@ -584,7 +584,7 @@
             "capexMn": 20.915549795,
             "deltaNwcMn": 0.09254624400000022,
             "fcfeMn": 31.372331324126577,
-            "pvMn": 24.454305550804357
+            "pvMn": 24.44567169922741
           },
           {
             "year": 3,
@@ -600,7 +600,7 @@
             "capexMn": 21.15720209295,
             "deltaNwcMn": 0.08285221643999918,
             "fcfeMn": 34.021167543526566,
-            "pvMn": 23.413267430546966
+            "pvMn": 23.400869071986925
           },
           {
             "year": 4,
@@ -616,7 +616,7 @@
             "capexMn": 21.348516827389503,
             "deltaNwcMn": 0.06559362323640094,
             "fcfeMn": 36.634169730918465,
-            "pvMn": 22.258886549058847
+            "pvMn": 22.24317185237651
           },
           {
             "year": 5,
@@ -632,12 +632,12 @@
             "capexMn": 21.578803661807598,
             "deltaNwcMn": 0.07895548608620384,
             "fcfeMn": 39.33427697006744,
-            "pvMn": 21.10048923270137
+            "pvMn": 21.081869786049964
           },
           {
             "year": "TV",
-            "fcfeMn": 356.1559033241792,
-            "pvMn": 191.0563605624092
+            "fcfeMn": 355.52470101434466,
+            "pvMn": 190.54946550085037
           }
         ]
       }
@@ -645,23 +645,23 @@
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
         "label": "Base",
         "cashFlowModel": "FCFE",
-        "spot": 19.88,
+        "spot": 19.28,
         "shares": 12319300.0,
-        "discountRatePct": 10.925,
-        "costOfEquityPct": 10.925,
+        "discountRatePct": 10.945,
+        "costOfEquityPct": 10.945,
         "costOfDebtPct": 0.8606653635932979,
         "terminalGrowthPct": 1.8000000000000003,
         "taxRatePct": 23.0,
-        "pvFcfeMn": 634.4031987004142,
+        "pvFcfeMn": 633.0076644463998,
         "netCashEffectiveMn": -111.507,
-        "equityValueMn": 522.8961987004142,
-        "price": 42.4453,
+        "equityValueMn": 521.5006644463998,
+        "price": 42.332,
         "segmentOrder": [
           "retail",
           "commercial",
@@ -687,7 +687,7 @@
             "capexMn": 21.100424254,
             "deltaNwcMn": 0.09759606350000016,
             "fcfeMn": 56.30028403626506,
-            "pvMn": 50.75527071107961
+            "pvMn": 50.74612108365862
           },
           {
             "year": 2,
@@ -703,7 +703,7 @@
             "capexMn": 21.462339451513998,
             "deltaNwcMn": 0.09047879937849945,
             "fcfeMn": 57.983188234689024,
-            "pvMn": 47.124116046254976
+            "pvMn": 47.10712749570263
           },
           {
             "year": 3,
@@ -719,7 +719,7 @@
             "capexMn": 21.80902996341758,
             "deltaNwcMn": 0.08667262797589537,
             "fcfeMn": 59.22780596002228,
-            "pvMn": 43.39476419053815
+            "pvMn": 43.371300163186916
           },
           {
             "year": 4,
@@ -735,7 +735,7 @@
             "capexMn": 22.13954224637895,
             "deltaNwcMn": 0.08262807074034306,
             "fcfeMn": 60.44072845907097,
-            "pvMn": 39.921967840226266
+            "pvMn": 39.89318877018791
           },
           {
             "year": 5,
@@ -751,29 +751,29 @@
             "capexMn": 22.45295486848822,
             "deltaNwcMn": 0.07835315552731714,
             "fcfeMn": 62.610519659581605,
-            "pvMn": 37.28207891998987
+            "pvMn": 37.24848692422692
           },
           {
             "year": "TV",
-            "fcfeMn": 698.4932494625103,
-            "pvMn": 415.92500099232535
+            "fcfeMn": 696.9656535096126,
+            "pvMn": 414.6414400094368
           }
         ]
       },
       "bull": {
         "label": "Bull",
         "cashFlowModel": "FCFE",
-        "spot": 19.88,
+        "spot": 19.28,
         "shares": 12319300.0,
-        "discountRatePct": 10.925,
-        "costOfEquityPct": 10.925,
+        "discountRatePct": 10.945,
+        "costOfEquityPct": 10.945,
         "costOfDebtPct": 0.8606653635932979,
         "terminalGrowthPct": 2.0,
         "taxRatePct": 22.4,
-        "pvFcfeMn": 698.8957666245396,
+        "pvFcfeMn": 697.3250083186066,
         "netCashEffectiveMn": -111.507,
-        "equityValueMn": 587.3887666245396,
-        "price": 47.6804,
+        "equityValueMn": 585.8180083186066,
+        "price": 47.5529,
         "segmentOrder": [
           "retail",
           "commercial",
@@ -799,7 +799,7 @@
             "capexMn": 22.8488176059,
             "deltaNwcMn": 0.13616851300000032,
             "fcfeMn": 60.740390643160474,
-            "pvMn": 54.758071348352914
+            "pvMn": 54.74820013805081
           },
           {
             "year": 2,
@@ -815,7 +815,7 @@
             "capexMn": 23.407583959943295,
             "deltaNwcMn": 0.12994566373099925,
             "fcfeMn": 62.96283207745415,
-            "pvMn": 51.171173848004045
+            "pvMn": 51.152726306773
           },
           {
             "year": 3,
@@ -831,7 +831,7 @@
             "capexMn": 23.941447939139696,
             "deltaNwcMn": 0.12415441376660485,
             "fcfeMn": 64.16686230014918,
-            "pvMn": 47.01348991791453
+            "pvMn": 46.98806920567222
           },
           {
             "year": 4,
@@ -847,7 +847,7 @@
             "capexMn": 24.447981433851986,
             "deltaNwcMn": 0.11779848714239272,
             "fcfeMn": 65.2934992797221,
-            "pvMn": 43.12729255382918
+            "pvMn": 43.096202819527036
           },
           {
             "year": 5,
@@ -863,29 +863,29 @@
             "capexMn": 24.92484450046486,
             "deltaNwcMn": 0.11089838758439008,
             "fcfeMn": 67.94280534810828,
-            "pvMn": 40.45724336431119
+            "pvMn": 40.420790473618275
           },
           {
             "year": "TV",
-            "fcfeMn": 776.4892039783803,
-            "pvMn": 462.3684955921278
+            "fcfeMn": 774.7530626614919,
+            "pvMn": 460.9190193749652
           }
         ]
       },
       "bear": {
         "label": "Bear",
         "cashFlowModel": "FCFE",
-        "spot": 19.88,
+        "spot": 19.28,
         "shares": 12319300.0,
-        "discountRatePct": 10.925,
-        "costOfEquityPct": 10.925,
+        "discountRatePct": 10.945,
+        "costOfEquityPct": 10.945,
         "costOfDebtPct": 0.8606653635932979,
         "terminalGrowthPct": 1.5,
         "taxRatePct": 24.0,
-        "pvFcfeMn": 509.55824112715464,
+        "pvFcfeMn": 508.4969691583029,
         "netCashEffectiveMn": -111.507,
-        "equityValueMn": 398.05124112715464,
-        "price": 32.3112,
+        "equityValueMn": 396.9899691583029,
+        "price": 32.225,
         "segmentOrder": [
           "retail",
           "commercial",
@@ -911,7 +911,7 @@
             "capexMn": 23.49101005875,
             "deltaNwcMn": 0.05125734900000012,
             "fcfeMn": 52.04377118238346,
-            "pvMn": 46.917981683464916
+            "pvMn": 46.909523802229444
           },
           {
             "year": 2,
@@ -927,7 +927,7 @@
             "capexMn": 23.684943403631248,
             "deltaNwcMn": 0.051715558635000214,
             "fcfeMn": 51.3968013277625,
-            "pvMn": 41.7712254864728
+            "pvMn": 41.75616668780772
           },
           {
             "year": 3,
@@ -943,7 +943,7 @@
             "capexMn": 23.833241311375517,
             "deltaNwcMn": 0.03954610873180453,
             "fcfeMn": 50.93026367080592,
-            "pvMn": 37.31535798655681
+            "pvMn": 37.295181161155185
           },
           {
             "year": 4,
@@ -959,7 +959,7 @@
             "capexMn": 23.98260205746328,
             "deltaNwcMn": 0.03982953229006991,
             "fcfeMn": 50.45408125146545,
-            "pvMn": 33.32564415554907
+            "pvMn": 33.30162026346379
           },
           {
             "year": 5,
@@ -975,12 +975,12 @@
             "capexMn": 24.061085967794153,
             "deltaNwcMn": 0.02092904275489893,
             "fcfeMn": 49.97467885546404,
-            "pvMn": 29.757937343767612
+            "pvMn": 29.73112476962679
           },
           {
             "year": "TV",
-            "fcfeMn": 538.1888492126895,
-            "pvMn": 320.47009447134343
+            "fcfeMn": 537.0492222159448,
+            "pvMn": 319.50335247401995
           }
         ]
       }
@@ -988,7 +988,7 @@
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
@@ -996,15 +996,15 @@
         "cashFlowModel": "FCFE",
         "spot": 26.96,
         "shares": 504501000.0,
-        "discountRatePct": 14.440000000000001,
-        "costOfEquityPct": 14.440000000000001,
+        "discountRatePct": 14.46,
+        "costOfEquityPct": 14.46,
         "costOfDebtPct": 0.02536812610264866,
         "terminalGrowthPct": 2.0,
         "taxRatePct": 25.0,
-        "pvFcfeMn": 1604.3194156722125,
+        "pvFcfeMn": 1601.7145513163541,
         "netCashEffectiveMn": 521.1,
-        "equityValueMn": 2125.4194156722124,
-        "price": 4.2129,
+        "equityValueMn": 2122.814551316354,
+        "price": 4.2078,
         "segmentOrder": [
           "hardware",
           "software",
@@ -1030,7 +1030,7 @@
             "capexMn": 70.10699520000001,
             "deltaNwcMn": -0.45450239999999553,
             "fcfeMn": 192.42430046979004,
-            "pvMn": 168.14426814906503,
+            "pvMn": 168.11488770731262,
             "collectiblesMn": 742.1172000000001,
             "hardwareMn": 1913.8812000000003,
             "softwareMn": 849.3513600000001
@@ -1049,7 +1049,7 @@
             "capexMn": 69.48816177600001,
             "deltaNwcMn": -0.30941671200000087,
             "fcfeMn": 195.78903499899005,
-            "pvMn": 149.49706538615746,
+            "pvMn": 149.44482565024583,
             "collectiblesMn": 808.9077480000002,
             "hardwareMn": 1875.6035760000002,
             "softwareMn": 789.8967648
@@ -1068,7 +1068,7 @@
             "capexMn": 69.45941733984002,
             "deltaNwcMn": -0.014372218079998333,
             "fcfeMn": 203.22697192365007,
-            "pvMn": 135.59628741132897,
+            "pvMn": 135.52522017618665,
             "collectiblesMn": 873.6203678400003,
             "hardwareMn": 1856.8475402400002,
             "softwareMn": 742.5029589119999
@@ -1087,7 +1087,7 @@
             "capexMn": 69.93998289590401,
             "deltaNwcMn": 0.2402827780319967,
             "fcfeMn": 212.25222632426522,
-            "pvMn": 123.7487605351956,
+            "pvMn": 123.66229097047332,
             "collectiblesMn": 934.7737935888003,
             "hardwareMn": 1856.8475402400002,
             "softwareMn": 705.3778109663999
@@ -1106,15 +1106,15 @@
             "capexMn": 70.49740919943746,
             "deltaNwcMn": 0.2787131517667234,
             "fcfeMn": 219.20125186626535,
-            "pvMn": 111.67444027725787,
+            "pvMn": 111.57690802096111,
             "collectiblesMn": 990.8602212041284,
             "hardwareMn": 1856.8475402400002,
             "softwareMn": 677.1626985277439
           },
           {
             "year": "TV",
-            "fcfeMn": 1797.309299868092,
-            "pvMn": 915.6585939132076
+            "fcfeMn": 1794.4243732230389,
+            "pvMn": 913.3904187911744
           }
         ]
       },
@@ -1123,15 +1123,15 @@
         "cashFlowModel": "FCFE",
         "spot": 26.96,
         "shares": 504501000.0,
-        "discountRatePct": 14.440000000000001,
-        "costOfEquityPct": 14.440000000000001,
+        "discountRatePct": 14.46,
+        "costOfEquityPct": 14.46,
         "costOfDebtPct": 0.02536812610264866,
         "terminalGrowthPct": 3.0,
         "taxRatePct": 24.0,
-        "pvFcfeMn": 2464.176727668879,
+        "pvFcfeMn": 2459.668776784255,
         "netCashEffectiveMn": 677.43,
-        "equityValueMn": 3141.606727668879,
-        "price": 6.2272,
+        "equityValueMn": 3137.098776784255,
+        "price": 6.2182,
         "segmentOrder": [
           "hardware",
           "software",
@@ -1157,7 +1157,7 @@
             "capexMn": 72.69197760000002,
             "deltaNwcMn": 0.8379888000000051,
             "fcfeMn": 228.03322916938723,
-            "pvMn": 199.26007442274312,
+            "pvMn": 199.22525700627924,
             "collectiblesMn": 775.8498,
             "hardwareMn": 1972.4694000000004,
             "softwareMn": 886.2796800000001
@@ -1176,7 +1176,7 @@
             "capexMn": 75.12157699200002,
             "deltaNwcMn": 1.214799696,
             "fcfeMn": 249.60705198058722,
-            "pvMn": 190.5904575860458,
+            "pvMn": 190.52385831772003,
             "collectiblesMn": 884.4687720000001,
             "hardwareMn": 2011.9187880000004,
             "softwareMn": 859.6912896000001
@@ -1195,7 +1195,7 @@
             "capexMn": 78.28447055616002,
             "deltaNwcMn": 1.5814467820800004,
             "fcfeMn": 274.7101477401137,
-            "pvMn": 183.29100608639368,
+            "pvMn": 183.19494161975013,
             "collectiblesMn": 999.4497123599999,
             "hardwareMn": 2072.2763516400005,
             "softwareMn": 842.4974638080001
@@ -1214,7 +1214,7 @@
             "capexMn": 82.17247145437443,
             "deltaNwcMn": 1.9440004491072074,
             "fcfeMn": 303.7238868290967,
-            "pvMn": 177.07920049145733,
+            "pvMn": 176.9554662308341,
             "collectiblesMn": 1119.3836778432,
             "hardwareMn": 2155.1674057056007,
             "softwareMn": 834.0724891699201
@@ -1233,15 +1233,15 @@
             "capexMn": 86.56640621576642,
             "deltaNwcMn": 2.1969673806959946,
             "fcfeMn": 336.30791373849564,
-            "pvMn": 171.3356913238449,
+            "pvMn": 171.18605317461854,
             "collectiblesMn": 1231.32204562752,
             "hardwareMn": 2262.925775990881,
             "softwareMn": 834.0724891699201
           },
           {
             "year": "TV",
-            "fcfeMn": 3027.9471254427494,
-            "pvMn": 1542.620297758394
+            "fcfeMn": 3022.662750005676,
+            "pvMn": 1538.5832004350532
           }
         ]
       },
@@ -1250,15 +1250,15 @@
         "cashFlowModel": "FCFE",
         "spot": 26.96,
         "shares": 504501000.0,
-        "discountRatePct": 14.440000000000001,
-        "costOfEquityPct": 14.440000000000001,
+        "discountRatePct": 14.46,
+        "costOfEquityPct": 14.46,
         "costOfDebtPct": 0.02536812610264866,
         "terminalGrowthPct": 1.0,
         "taxRatePct": 26.0,
-        "pvFcfeMn": 995.4861045051653,
+        "pvFcfeMn": 994.0285622041649,
         "netCashEffectiveMn": 364.77,
-        "equityValueMn": 1360.256104505165,
-        "price": 2.6962,
+        "equityValueMn": 1358.798562204165,
+        "price": 2.6934,
         "segmentOrder": [
           "hardware",
           "software",
@@ -1284,7 +1284,7 @@
             "capexMn": 84.86412000000001,
             "deltaNwcMn": -1.8748223999999993,
             "fcfeMn": 143.63309778619282,
-            "pvMn": 125.5095227072639,
+            "pvMn": 125.48759198514136,
             "collectiblesMn": 708.3846000000001,
             "hardwareMn": 1855.2930000000001,
             "softwareMn": 830.8872000000001
@@ -1303,7 +1303,7 @@
             "capexMn": 81.38389215000001,
             "deltaNwcMn": -1.6705093680000047,
             "fcfeMn": 137.58200196619285,
-            "pvMn": 105.05238735154128,
+            "pvMn": 105.01567820974005,
             "collectiblesMn": 736.7199840000001,
             "hardwareMn": 1762.52835,
             "softwareMn": 756.1073520000001
@@ -1322,7 +1322,7 @@
             "capexMn": 78.661689084,
             "deltaNwcMn": -1.3066574716799977,
             "fcfeMn": 137.30162091276569,
-            "pvMn": 91.60983837481531,
+            "pvMn": 91.56182483366736,
             "collectiblesMn": 758.8215835200001,
             "hardwareMn": 1692.027216,
             "softwareMn": 695.6187638400002
@@ -1341,7 +1341,7 @@
             "capexMn": 76.55474662704,
             "deltaNwcMn": -1.011332379340793,
             "fcfeMn": 137.87394249960238,
-            "pvMn": 80.38421923716746,
+            "pvMn": 80.32805068713175,
             "collectiblesMn": 773.9980151904001,
             "hardwareMn": 1641.2663995199998,
             "softwareMn": 646.9254503712001
@@ -1360,15 +1360,15 @@
             "capexMn": 74.7404076594384,
             "deltaNwcMn": -0.8708827044487677,
             "fcfeMn": 136.682901692095,
-            "pvMn": 69.63457741221627,
+            "pvMn": 69.5737611911148,
             "collectiblesMn": 789.4779754942082,
             "hardwareMn": 1592.0284075343998,
             "softwareMn": 608.1099233489281
           },
           {
             "year": "TV",
-            "fcfeMn": 1027.1557344420828,
-            "pvMn": 523.295559422161
+            "fcfeMn": 1025.6295000669832,
+            "pvMn": 522.0616552973696
           }
         ]
       }
@@ -1376,7 +1376,7 @@
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "bull": {
@@ -1384,15 +1384,15 @@
         "cashFlowModel": "FCFE",
         "spot": 318.12,
         "shares": 209552000.0,
-        "discountRatePct": 10.870000000000001,
-        "costOfEquityPct": 10.870000000000001,
+        "discountRatePct": 10.89,
+        "costOfEquityPct": 10.89,
         "costOfDebtPct": 3.540788134360913,
         "terminalGrowthPct": 2.25,
         "taxRatePct": 20.0,
-        "pvFcfeMn": 34402.350302523264,
+        "pvFcfeMn": 34323.55760014688,
         "netCashEffectiveMn": -23407.05,
-        "equityValueMn": 10995.300302523263,
-        "price": 52.4705,
+        "equityValueMn": 10916.50760014688,
+        "price": 52.0945,
         "segmentOrder": [
           "liquefaction",
           "marketing"
@@ -1415,7 +1415,7 @@
             "capexMn": 2453.040968105,
             "deltaNwcMn": 8.411850404999996,
             "fcfeMn": 3066.3186740213464,
-            "pvMn": 2765.6883503394483
+            "pvMn": 2765.1895337914566
           },
           {
             "year": 2,
@@ -1430,7 +1430,7 @@
             "capexMn": 2519.3948902997,
             "deltaNwcMn": 8.654859416699992,
             "fcfeMn": 3178.5429048881697,
-            "pvMn": 2585.8300790873973
+            "pvMn": 2584.897408191795
           },
           {
             "year": 3,
@@ -1445,7 +1445,7 @@
             "capexMn": 2575.0700826402576,
             "deltaNwcMn": 7.261981609637985,
             "fcfeMn": 3207.2453383194925,
-            "pvMn": 2353.369062943392
+            "pvMn": 2352.0959393232065
           },
           {
             "year": 4,
@@ -1460,7 +1460,7 @@
             "capexMn": 2621.0618130556736,
             "deltaNwcMn": 5.998921358532527,
             "fcfeMn": 3215.3056395187577,
-            "pvMn": 2127.9727984420538
+            "pvMn": 2126.4380182675636
           },
           {
             "year": 5,
@@ -1475,12 +1475,12 @@
             "capexMn": 2654.8405206579323,
             "deltaNwcMn": 4.40591838290328,
             "fcfeMn": 3200.07088027316,
-            "pvMn": 1910.2462695133815
+            "pvMn": 1908.5242410762871
           },
           {
             "year": "TV",
-            "fcfeMn": 37959.07743711492,
-            "pvMn": 22659.243742197592
+            "fcfeMn": 37871.20920230678,
+            "pvMn": 22586.41245949657
           }
         ]
       }
@@ -1488,7 +1488,7 @@
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
@@ -1496,15 +1496,15 @@
         "cashFlowModel": "FCFE",
         "spot": 63.03,
         "shares": 4210799000.0,
-        "discountRatePct": 13.454999999999998,
-        "costOfEquityPct": 13.454999999999998,
+        "discountRatePct": 13.474999999999998,
+        "costOfEquityPct": 13.474999999999998,
         "costOfDebtPct": 5.476135326362066,
         "terminalGrowthPct": 3.0,
         "taxRatePct": 22.0,
-        "pvFcfeMn": 131372.9887920639,
+        "pvFcfeMn": 131108.06835777784,
         "netCashEffectiveMn": -5115.796,
-        "equityValueMn": 126257.1927920639,
-        "price": 29.9841,
+        "equityValueMn": 125992.27235777785,
+        "price": 29.9212,
         "segmentOrder": [
           "ucan",
           "emea",
@@ -1530,7 +1530,7 @@
             "capexMn": 3423.344535936,
             "deltaNwcMn": 57.76847014399988,
             "fcfeMn": 9797.699533212955,
-            "pvMn": 8635.758259409418
+            "pvMn": 8634.236204637988
           },
           {
             "year": 2,
@@ -1546,7 +1546,7 @@
             "capexMn": 3813.9934994865603,
             "deltaNwcMn": 60.0998405462401,
             "fcfeMn": 11614.099142844061,
-            "pvMn": 9022.735966566304
+            "pvMn": 9019.555727452238
           },
           {
             "year": 3,
@@ -1562,7 +1562,7 @@
             "capexMn": 4191.550364638791,
             "deltaNwcMn": 58.08567156188167,
             "fcfeMn": 13508.47253606874,
-            "pvMn": 9249.863495921421
+            "pvMn": 9244.973484923028
           },
           {
             "year": 4,
@@ -1578,7 +1578,7 @@
             "capexMn": 4555.784874898457,
             "deltaNwcMn": 56.036078501487054,
             "fcfeMn": 15296.734370569844,
-            "pvMn": 9232.17790086327
+            "pvMn": 9225.670925810233
           },
           {
             "year": 5,
@@ -1594,12 +1594,12 @@
             "capexMn": 4895.380546798146,
             "deltaNwcMn": 52.2454879845676,
             "fcfeMn": 16496.946635933367,
-            "pvMn": 8775.772754705105
+            "pvMn": 8768.041818520791
           },
           {
             "year": "TV",
-            "fcfeMn": 162523.72104267214,
-            "pvMn": 86456.68041459838
+            "fcfeMn": 162213.4132220656,
+            "pvMn": 86215.59019643356
           }
         ]
       },
@@ -1608,15 +1608,15 @@
         "cashFlowModel": "FCFE",
         "spot": 63.03,
         "shares": 4210799000.0,
-        "discountRatePct": 13.454999999999998,
-        "costOfEquityPct": 13.454999999999998,
+        "discountRatePct": 13.474999999999998,
+        "costOfEquityPct": 13.474999999999998,
         "costOfDebtPct": 5.476135326362066,
         "terminalGrowthPct": 3.5000000000000004,
         "taxRatePct": 21.5,
-        "pvFcfeMn": 163500.40165041393,
+        "pvFcfeMn": 163151.3208042807,
         "netCashEffectiveMn": -5115.796,
-        "equityValueMn": 158384.60565041393,
-        "price": 37.6139,
+        "equityValueMn": 158035.5248042807,
+        "price": 37.531,
         "segmentOrder": [
           "ucan",
           "emea",
@@ -1642,7 +1642,7 @@
             "capexMn": 3323.4876089727995,
             "deltaNwcMn": 67.1464685439999,
             "fcfeMn": 10888.235833985322,
-            "pvMn": 9596.964288912188
+            "pvMn": 9595.272821313349
           },
           {
             "year": 2,
@@ -1658,7 +1658,7 @@
             "capexMn": 3769.1582269359997,
             "deltaNwcMn": 71.88235773600013,
             "fcfeMn": 13403.545827942999,
-            "pvMn": 10412.917397542213
+            "pvMn": 10409.24716189286
           },
           {
             "year": 3,
@@ -1674,7 +1674,7 @@
             "capexMn": 4217.55403496625,
             "deltaNwcMn": 72.32190452100804,
             "fcfeMn": 15625.819512602324,
-            "pvMn": 10699.706951881639
+            "pvMn": 10694.05047006465
           },
           {
             "year": 4,
@@ -1690,7 +1690,7 @@
             "capexMn": 4637.91255615428,
             "deltaNwcMn": 67.79976148194032,
             "fcfeMn": 17853.90847265014,
-            "pvMn": 10775.532558266927
+            "pvMn": 10767.93780410461
           },
           {
             "year": 5,
@@ -1706,12 +1706,12 @@
             "capexMn": 5043.648862057934,
             "deltaNwcMn": 65.44133966187962,
             "fcfeMn": 20125.656104120928,
-            "pvMn": 10706.113586159163
+            "pvMn": 10696.682133997616
           },
           {
             "year": "TV",
-            "fcfeMn": 209242.13026383892,
-            "pvMn": 111309.16686765179
+            "fcfeMn": 208822.59717057808,
+            "pvMn": 110988.1304129076
           }
         ]
       },
@@ -1720,15 +1720,15 @@
         "cashFlowModel": "FCFE",
         "spot": 63.03,
         "shares": 4210799000.0,
-        "discountRatePct": 13.454999999999998,
-        "costOfEquityPct": 13.454999999999998,
+        "discountRatePct": 13.474999999999998,
+        "costOfEquityPct": 13.474999999999998,
         "costOfDebtPct": 5.476135326362066,
         "terminalGrowthPct": 2.5,
         "taxRatePct": 22.5,
-        "pvFcfeMn": 92783.40242900903,
+        "pvFcfeMn": 92606.63147824528,
         "netCashEffectiveMn": -5115.796,
-        "equityValueMn": 87667.60642900903,
-        "price": 20.8197,
+        "equityValueMn": 87490.83547824528,
+        "price": 20.7777,
         "segmentOrder": [
           "ucan",
           "emea",
@@ -1754,7 +1754,7 @@
             "capexMn": 3552.7609138560006,
             "deltaNwcMn": 7.7274706816000105,
             "fcfeMn": 7717.621436538676,
-            "pvMn": 6802.363436198208
+            "pvMn": 6801.164517769267
           },
           {
             "year": 2,
@@ -1770,7 +1770,7 @@
             "capexMn": 3811.3601575358402,
             "deltaNwcMn": 7.388549819423986,
             "fcfeMn": 9041.96891410607,
-            "pvMn": 7024.505054285354
+            "pvMn": 7022.029130595093
           },
           {
             "year": 3,
@@ -1786,7 +1786,7 @@
             "capexMn": 4029.393331144743,
             "deltaNwcMn": 6.22951924596866,
             "fcfeMn": 10339.59338085367,
-            "pvMn": 7079.988290375752
+            "pvMn": 7076.245400480814
           },
           {
             "year": 4,
@@ -1802,7 +1802,7 @@
             "capexMn": 4220.59016194825,
             "deltaNwcMn": 5.462766594385911,
             "fcfeMn": 11097.059847454126,
-            "pvMn": 6697.5099525380965
+            "pvMn": 6692.789448812257
           },
           {
             "year": 5,
@@ -1818,12 +1818,12 @@
             "capexMn": 4396.134297798881,
             "deltaNwcMn": 5.01554673858945,
             "fcfeMn": 11830.820723678315,
-            "pvMn": 6293.564285799878
+            "pvMn": 6288.020028305367
           },
           {
             "year": "TV",
-            "fcfeMn": 110694.58002528775,
-            "pvMn": 58885.47140981173
+            "fcfeMn": 110492.85869494553,
+            "pvMn": 58726.382952282474
           }
         ]
       }
@@ -1831,7 +1831,7 @@
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2026-12-30T21:15:16Z",
+    "updatedAt": "2026-12-31T02:31:56Z",
     "cashFlowModel": "FCFE",
     "cases": {
       "base": {
@@ -1839,15 +1839,15 @@
         "cashFlowModel": "FCFE",
         "spot": 13.15,
         "shares": 1282741000.0,
-        "discountRatePct": 16.615000000000002,
-        "costOfEquityPct": 16.615000000000002,
+        "discountRatePct": 16.635,
+        "costOfEquityPct": 16.635,
         "costOfDebtPct": 7.0,
         "terminalGrowthPct": 3.0,
         "taxRatePct": 26.0,
-        "pvFcfeMn": 8907.092232521027,
+        "pvFcfeMn": 8892.46382885889,
         "netCashEffectiveMn": 1486.315,
-        "equityValueMn": 10393.407232521027,
-        "price": 8.1025,
+        "equityValueMn": 10378.77882885889,
+        "price": 8.0911,
         "segmentOrder": [
           "lending",
           "financialServices",
@@ -1873,7 +1873,7 @@
             "capexMn": 105.59006383200001,
             "deltaNwcMn": 1.3366820339999999,
             "fcfeMn": 651.0908715156,
-            "pvMn": 558.3251481504095
+            "pvMn": 558.2294092816051
           },
           {
             "year": 2,
@@ -1889,7 +1889,7 @@
             "capexMn": 126.41314669698004,
             "deltaNwcMn": 1.4197556498850012,
             "fcfeMn": 884.2718591620411,
-            "pvMn": 650.2449247084102
+            "pvMn": 650.0219421819655
           },
           {
             "year": 3,
@@ -1905,7 +1905,7 @@
             "capexMn": 146.75224357475227,
             "deltaNwcMn": 1.3867566053026525,
             "fcfeMn": 1141.4891495591912,
-            "pvMn": 719.7945231156846
+            "pvMn": 719.4243060607755
           },
           {
             "year": 4,
@@ -1921,7 +1921,7 @@
             "capexMn": 165.6093345510262,
             "deltaNwcMn": 1.2857107483823125,
             "fcfeMn": 1356.8947143006478,
-            "pvMn": 733.7168353979138
+            "pvMn": 733.2137081131685
           },
           {
             "year": 5,
@@ -1937,12 +1937,12 @@
             "capexMn": 183.0918275068484,
             "deltaNwcMn": 1.1919881560787875,
             "fcfeMn": 1572.4198077928543,
-            "pvMn": 729.1156545696379
+            "pvMn": 728.4907429675782
           },
           {
             "year": "TV",
-            "fcfeMn": 11895.64746255336,
-            "pvMn": 5515.895146578971
+            "fcfeMn": 11878.198768072165,
+            "pvMn": 5503.083720253798
           }
         ]
       },
@@ -1951,15 +1951,15 @@
         "cashFlowModel": "FCFE",
         "spot": 13.15,
         "shares": 1282741000.0,
-        "discountRatePct": 16.615000000000002,
-        "costOfEquityPct": 16.615000000000002,
+        "discountRatePct": 16.635,
+        "costOfEquityPct": 16.635,
         "costOfDebtPct": 7.0,
         "terminalGrowthPct": 3.5000000000000004,
         "taxRatePct": 24.0,
-        "pvFcfeMn": 12160.231345011849,
+        "pvFcfeMn": 12139.240995418611,
         "netCashEffectiveMn": 1486.315,
-        "equityValueMn": 13646.546345011848,
-        "price": 10.6386,
+        "equityValueMn": 13625.555995418612,
+        "price": 10.6222,
         "segmentOrder": [
           "lending",
           "financialServices",
@@ -1985,7 +1985,7 @@
             "capexMn": 101.26734357,
             "deltaNwcMn": 1.1549401785,
             "fcfeMn": 765.8565616520999,
-            "pvMn": 656.7393231163229
+            "pvMn": 656.6267086655806
           },
           {
             "year": 2,
@@ -2001,7 +2001,7 @@
             "capexMn": 127.15402811909999,
             "deltaNwcMn": 1.294334227454999,
             "fcfeMn": 1084.4619824049387,
-            "pvMn": 797.4537386797156
+            "pvMn": 797.1802751852434
           },
           {
             "year": 3,
@@ -2017,7 +2017,7 @@
             "capexMn": 152.321964668181,
             "deltaNwcMn": 1.2583968274540513,
             "fcfeMn": 1435.3311403211742,
-            "pvMn": 905.0839371180534
+            "pvMn": 904.6184188362596
           },
           {
             "year": 4,
@@ -2033,7 +2033,7 @@
             "capexMn": 176.82460728811972,
             "deltaNwcMn": 1.2251321309969372,
             "fcfeMn": 1817.2277970179834,
-            "pvMn": 982.6338140850996
+            "pvMn": 981.959998439979
           },
           {
             "year": 5,
@@ -2049,12 +2049,12 @@
             "capexMn": 199.44855081110626,
             "deltaNwcMn": 1.1311971761493247,
             "fcfeMn": 2138.8082079406854,
-            "pvMn": 991.7444048994215
+            "pvMn": 990.8943990313329
           },
           {
             "year": "TV",
-            "fcfeMn": 16878.89054684414,
-            "pvMn": 7826.576127113238
+            "fcfeMn": 16853.189914111983,
+            "pvMn": 7807.961195260215
           }
         ]
       },
@@ -2063,15 +2063,15 @@
         "cashFlowModel": "FCFE",
         "spot": 13.15,
         "shares": 1282741000.0,
-        "discountRatePct": 16.615000000000002,
-        "costOfEquityPct": 16.615000000000002,
+        "discountRatePct": 16.635,
+        "costOfEquityPct": 16.635,
         "costOfDebtPct": 7.0,
         "terminalGrowthPct": 2.25,
         "taxRatePct": 27.0,
-        "pvFcfeMn": 5333.855242426858,
+        "pvFcfeMn": 5325.654851369562,
         "netCashEffectiveMn": 1486.315,
-        "equityValueMn": 6820.170242426858,
-        "price": 5.3169,
+        "equityValueMn": 6811.969851369561,
+        "price": 5.3105,
         "segmentOrder": [
           "lending",
           "financialServices",
@@ -2097,7 +2097,7 @@
             "capexMn": 114.67715660700001,
             "deltaNwcMn": 1.2555821737499997,
             "fcfeMn": 461.0567957527501,
-            "pvMn": 395.3666301528535
+            "pvMn": 395.29883461460975
           },
           {
             "year": 2,
@@ -2113,7 +2113,7 @@
             "capexMn": 127.39580341332002,
             "deltaNwcMn": 1.2229468083000015,
             "fcfeMn": 594.752772435012,
-            "pvMn": 437.3485006054616
+            "pvMn": 437.19852469654467
           },
           {
             "year": 3,
@@ -2129,7 +2129,7 @@
             "capexMn": 138.88673903882707,
             "deltaNwcMn": 1.1048976562987534,
             "fcfeMn": 735.4424706077315,
-            "pvMn": 463.75163759948026
+            "pvMn": 463.51311290949207
           },
           {
             "year": 4,
@@ -2145,7 +2145,7 @@
             "capexMn": 149.90699378340392,
             "deltaNwcMn": 1.0596398792862374,
             "fcfeMn": 843.7832993740424,
-            "pvMn": 456.260906357366
+            "pvMn": 455.9480372778028
           },
           {
             "year": 5,
@@ -2161,12 +2161,12 @@
             "capexMn": 159.8595788561656,
             "deltaNwcMn": 0.9569793339193922,
             "fcfeMn": 951.3560593442762,
-            "pvMn": 441.1344810717192
+            "pvMn": 440.75639283076237
           },
           {
             "year": "TV",
-            "fcfeMn": 6771.747794497196,
-            "pvMn": 3139.9930866399777
+            "fcfeMn": 6762.332781922295,
+            "pvMn": 3132.9399490403503
           }
         ]
       }
