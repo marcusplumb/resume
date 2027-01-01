@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:14:59Z",
+  "updatedAt": "2027-01-01T18:52:03Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33733,
@@ -77,14 +77,6 @@
       "priceCents": 12195,
       "currency": "USD"
     },
-    "HUT": {
-      "priceCents": 5189,
-      "currency": "USD"
-    },
-    "INVH": {
-      "priceCents": 2693,
-      "currency": "USD"
-    },
     "KMI": {
       "priceCents": 3337,
       "currency": "USD"
@@ -95,6 +87,14 @@
     },
     "LNG": {
       "priceCents": 31178,
+      "currency": "USD"
+    },
+    "MAA": {
+      "priceCents": 11841,
+      "currency": "USD"
+    },
+    "MARA": {
+      "priceCents": 446,
       "currency": "USD"
     }
   }
