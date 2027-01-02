@@ -1,7 +1,7 @@
 {
   "AMH": {
     "ticker": "AMH",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 36.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 32.82,
@@ -16,7 +16,7 @@
   },
   "BB": {
     "ticker": "BB",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 17.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 14.34,
@@ -31,7 +31,7 @@
   },
   "BBW": {
     "ticker": "BBW",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 38.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 18.69,
@@ -46,7 +46,7 @@
   },
   "GME": {
     "ticker": "GME",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 12.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 26.96,
@@ -61,7 +61,7 @@
   },
   "HUT": {
     "ticker": "HUT",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 10.0,
     "source": "multiples_midpoint",
     "spot": 51.89,
@@ -73,7 +73,7 @@
   },
   "LNG": {
     "ticker": "LNG",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 156.5,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 311.78,
@@ -86,7 +86,7 @@
   },
   "NFLX": {
     "ticker": "NFLX",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 39.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 62.34,
@@ -101,7 +101,7 @@
   },
   "SOFI": {
     "ticker": "SOFI",
-    "updatedAt": "2027-01-02T11:20:38Z",
+    "updatedAt": "2027-01-02T18:15:26Z",
     "centralEstimate": 11.0,
     "source": "blend(multiples_midpoint, dcf_bull)",
     "spot": 13.15,
