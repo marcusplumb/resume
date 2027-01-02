@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:52:03Z",
+  "updatedAt": "2027-01-02T00:17:24Z",
   "symbols": {
     "AAPL": {
       "priceCents": 33733,
@@ -55,46 +55,6 @@
     },
     "CNXN": {
       "priceCents": 8303,
-      "currency": "USD"
-    },
-    "CRCT": {
-      "priceCents": 1010,
-      "currency": "USD"
-    },
-    "CRWD": {
-      "priceCents": 26957,
-      "currency": "USD"
-    },
-    "CTRA": {
-      "priceCents": 3256,
-      "currency": "USD"
-    },
-    "DIS": {
-      "priceCents": 13312,
-      "currency": "USD"
-    },
-    "DKS": {
-      "priceCents": 12195,
-      "currency": "USD"
-    },
-    "KMI": {
-      "priceCents": 3337,
-      "currency": "USD"
-    },
-    "LC": {
-      "priceCents": 1921,
-      "currency": "USD"
-    },
-    "LNG": {
-      "priceCents": 31178,
-      "currency": "USD"
-    },
-    "MAA": {
-      "priceCents": 11841,
-      "currency": "USD"
-    },
-    "MARA": {
-      "priceCents": 446,
       "currency": "USD"
     }
   }
